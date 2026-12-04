@@ -97,6 +97,7 @@ Libraries, agents and MCP servers you can run yourself. Check each licence; not 
 
 For teams whose product includes LLM features that need their own tests.
 
+- [Chatbot Test Plan Builder](https://www.aitechbom.site/tools/chatbot-test-plan) - Generates manual QA cases from selected chatbot capabilities and exports expected responses and failure criteria as CSV.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Evaluation framework for LLM apps, written like unit tests.
 - [garak](https://github.com/NVIDIA/garak) - Scans LLMs for vulnerabilities such as prompt injection and data leakage.
 - [Giskard](https://github.com/Giskard-AI/giskard-oss) - Evaluation and testing library for LLM agents.
