@@ -126,6 +126,7 @@ Public apps built for practising test automation. They are also a safe place to 
 - [Restful Booker](https://restful-booker.herokuapp.com/) - Hotel booking REST API for API testing practice.
 - [Sauce Demo](https://www.saucedemo.com/) - Demo store from Sauce Labs, with test users that trigger specific bugs.
 - [The Internet](https://the-internet.herokuapp.com/) - Pages that reproduce tricky web UI patterns.
+- [TidalFrame AI](https://tidalframe.ai/agents) - Practice testing booking, stock split and triage logic with interactive simulations and a read-only JSON API.
 - [UI Testing Playground](http://uitestingplayground.com/) - Pages that reproduce automation pitfalls such as dynamic IDs and delayed elements.
 
 ## Papers
