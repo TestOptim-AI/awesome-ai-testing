@@ -87,6 +87,7 @@ Libraries, agents and MCP servers you can run yourself. Check each licence; not 
 - [Shortest](https://github.com/antiwork/shortest) - Natural-language end-to-end tests run with Playwright and an LLM.
 - [Skyvern](https://github.com/Skyvern-AI/skyvern) - Automates browser workflows with LLMs and computer vision.
 - [Stagehand](https://github.com/browserbase/stagehand) - SDK that combines AI actions with code for browser automation.
+- [Testence](https://github.com/kiselas/testence) - Helps coding agents write Playwright tests that check UI and API state and run under pytest without a model.
 
 ## API and unit test generation
 
