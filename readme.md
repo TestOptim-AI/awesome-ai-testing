@@ -99,6 +99,7 @@ For teams whose product includes LLM features that need their own tests.
 
 - [DeepEval](https://github.com/confident-ai/deepeval) - Evaluation framework for LLM apps, written like unit tests.
 - [garak](https://github.com/NVIDIA/garak) - Scans LLMs for vulnerabilities such as prompt injection and data leakage.
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) - Measures chatbot answers through the NeoMundi API and returns signals with their sources and reasons for missing values.
 - [Giskard](https://github.com/Giskard-AI/giskard-oss) - Evaluation and testing library for LLM agents.
 - [promptfoo](https://github.com/promptfoo/promptfoo) - Tests prompts, agents and RAG pipelines, including red-teaming.
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Evaluation metrics for LLM and RAG applications.
